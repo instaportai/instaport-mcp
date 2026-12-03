@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.instaport/instaport",
+  "title": "Instaport",
+  "description": "Research stocks, funds, crypto and your portfolio in Claude, ChatGPT, Muse, Grok or Gemini.",
+  "version": "1.0.2",
+  "websiteUrl": "https://instaport.ai/products/connect-your-ai",
+  "repository": {
+    "url": "https://github.com/instaportai/instaport-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.instaport.ai/mcp"
+    }
+  ]
+}
